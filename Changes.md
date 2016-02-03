@@ -1,4 +1,5 @@
-# 0.6.2-beta [Not Released]
+# 0.6.2-beta [02-03-2016]
+- FIX: Tempo stepper non editable.
 - FIX: Dirty project on Pattern clear action.
 - FEATURE: Simple back button implementation
 - FIX: PlayButton reacts to save and deselects.
