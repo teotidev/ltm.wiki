@@ -1,4 +1,4 @@
-# 0.6.2-beta [02-03-2016] [Not Released]
+# 0.6.2-beta [Not Released]
 - PlayButton reacts to save and deselects.
 - Created loader image.
 - ToolBar visible by default now.
