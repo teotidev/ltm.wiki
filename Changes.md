@@ -1,4 +1,5 @@
 # 0.6.2-beta [Not Released]
+- Dirty project on Pattern clear action.
 - Simple back button implementation
 - PlayButton reacts to save and deselects.
 - Created loader image.
