@@ -1,4 +1,5 @@
 # 0.6.1-beta
+- Fixed orientation change bug with knobs and app state.
 - Added resize view port on initialize, trying to fix layout bug at start.
 - Updated startup commands to execute per frame.
 - Added proto loading images.
