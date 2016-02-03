@@ -1,4 +1,5 @@
 # 0.6.2-beta [Not Released]
+- Simple back button implementation
 - PlayButton reacts to save and deselects.
 - Created loader image.
 - ToolBar visible by default now.
