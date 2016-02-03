@@ -1,3 +1,8 @@
+# 0.6.2-beta [02-03-2016]
+- PlayButton reacts to save and deselects.
+- Created loader image.
+- ToolBar visible by default now.
+
 # 0.6.1-beta [02-03-2016]
 - Fixed orientation change bug with knobs and app state.
 - Added resize view port on initialize, trying to fix layout bug at start.
