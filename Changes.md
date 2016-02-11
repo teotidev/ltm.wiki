@@ -1,3 +1,6 @@
+# 0.7.0 [Not released]
+- FIX: sound engine was a preset problem, removed reset sound engine action.
+
 # 0.6.2-beta [02-03-2016]
 - FIX: Tempo stepper non editable.
 - FIX: Dirty project on Pattern clear action.
