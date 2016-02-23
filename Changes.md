@@ -1,4 +1,5 @@
 # 0.7.0 [Not released]
+- CODE: New app template design.
 - FIX: sound engine was a preset problem, removed reset sound engine action.
 
 # 0.6.2-beta [02-03-2016]
