@@ -1,8 +1,10 @@
-# 0.7.0 [Not released]
+# 0.7.0 [20-23-2016 (not released publicly]
+- FEATURE: Scale info text.
 - FEATURE: Note labels.
 - FEATURE: Octave up/down navigation.
 - FEATURE: Added PresetList to replace PresetPickerList.
 - CODE: New app template design.
+- FEATURE: Save/Load/New Projects.
 - FIX: sound engine was a preset problem, removed reset sound engine action.
 
 # 0.6.2-beta [02-03-2016]
