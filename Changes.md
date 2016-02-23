@@ -1,4 +1,4 @@
-# 0.9.0-beta [NOT RELEASED]
+# 0.9.0 [NOT RELEASED]
 
 
 # 0.7.0 [20-23-2016 (not released publicly)]
