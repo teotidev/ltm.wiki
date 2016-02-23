@@ -1,4 +1,5 @@
 # 0.7.0 [Not released]
+- FEATURE: Note labels.
 - FEATURE: Octave up/down navigation.
 - FEATURE: Added PresetList to replace PresetPickerList.
 - CODE: New app template design.
