@@ -1,4 +1,7 @@
-# 0.7.0 [20-23-2016 (not released publicly]
+# 0.9.0-beta [NOT RELEASED]
+
+
+# 0.7.0 [20-23-2016 (not released publicly)]
 - FEATURE: Scale info text.
 - FEATURE: Note labels.
 - FEATURE: Octave up/down navigation.
