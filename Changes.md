@@ -1,4 +1,5 @@
 # 0.7.0 [Not released]
+- FEATURE: Octave up/down navigation.
 - FEATURE: Added PresetList to replace PresetPickerList.
 - CODE: New app template design.
 - FIX: sound engine was a preset problem, removed reset sound engine action.
