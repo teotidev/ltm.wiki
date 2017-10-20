@@ -1,4 +1,6 @@
-# 0.9.1 [NYR]
+# 0.9.2 []
+
+# 0.9.1 [10-20-2017]
 
 - Added - Add key and scale buttons to pattern actions.
 - Added - Double tap on pattern button takes you to the pattern (Mixer, Song).
