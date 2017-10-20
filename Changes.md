@@ -1,5 +1,12 @@
 # 0.9.2 []
 
+- Fixed - No Pattern data in selected pattern, disable copy.
+- Fixed - No patterns in song, song sections, disable menu item for export.
+- Fixed - Error 1009 - AbstractUIController/contentManager_cancelHandler() .
+- Fixed - Keyboard - multi touch = stuck notes.
+- Fixed - Menu button - full hit area.
+- Fixed - PatternState - pattern select toggle not showing bar.
+
 # 0.9.1 [10-20-2017]
 
 - Added - Add key and scale buttons to pattern actions.
