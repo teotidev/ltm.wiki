@@ -1,5 +1,6 @@
 # 0.9.2 []
 
+- Fixed - SawSynth, OSC check (labels).
 - Fixed - Change to pattern mode from song when stopped.
 - Fixed - No Pattern data in selected pattern, disable copy.
 - Fixed - No patterns in song, song sections, disable menu item for export.
