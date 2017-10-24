@@ -1,4 +1,6 @@
-# 0.9.2 []
+# 0.9.3 []
+
+# 0.9.2 [10-24-2017]
 
 - Fixed - Master delay controls.
 - Added - Pattern velocity memory toggle in pattern actions.
