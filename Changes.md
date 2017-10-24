@@ -1,5 +1,7 @@
 # 0.9.2 []
 
+- Added - Pattern velocity memory toggle in pattern actions.
+- Fixed - Short note non editable creation.
 - Fixed - StaticFlanger error on add effect.
 - Fixed - SawSynth, OSC check (labels).
 - Fixed - Change to pattern mode from song when stopped.
