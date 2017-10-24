@@ -1,5 +1,8 @@
 # 0.9.3 []
 
+- Updated - Some minor UI placement and metric changes.
+- Added - Action icons.
+
 # 0.9.2 [10-24-2017]
 
 - Fixed - Master delay controls.
