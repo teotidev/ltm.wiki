@@ -1,5 +1,6 @@
 # 0.9.2 []
 
+- Fixed - Master delay controls.
 - Added - Pattern velocity memory toggle in pattern actions.
 - Fixed - Short note non editable creation.
 - Fixed - StaticFlanger error on add effect.
