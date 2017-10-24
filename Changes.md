@@ -1,5 +1,6 @@
 # 0.9.3 []
 
+- Added - Global action screen (moved scale, scale key and time signature to this screen).
 - Updated - Some minor UI placement and metric changes.
 - Added - Action icons.
 
