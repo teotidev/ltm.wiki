@@ -1,4 +1,4 @@
-# 0.9.3 []
+# 0.9.3 [10-26-2017]
 
 - Added - Show indication of has notes for whole global pattern.
 - Added - Pattern Copy/Paste Dialog.
