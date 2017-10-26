@@ -1,5 +1,6 @@
 # 0.9.4 []
 
+- Fixed - Song - DND needs to show blue drag indicator trail.
 - Added - Song trash icon for section item removal.
 - Fixed - Setting color keyboard change is not refreshing UI.
 
