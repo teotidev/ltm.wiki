@@ -5,7 +5,7 @@
 - Fixed - Clear Pattern/Machine clears all notes, automation and resets shuffle of selected pattern.
 - Added - Save as .caustic tied to config property, "saveAsCaustic":true
 - Added - Global action screen (moved scale, scale key and time signature to this screen).
-- Updated - Some minor UI placement and metric changes.
+- Updated - Some minor/major UI placement and metric changes.
 - Added - Action icons.
 
 # 0.9.2 [10-24-2017]
