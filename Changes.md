@@ -1,6 +1,7 @@
 # 0.9.3 []
 
 - Added - Show indication of has notes for whole global pattern.
+- Added - Pattern Copy/Paste Dialog.
 - Fixed - Clear Pattern/Machine clears all notes, automation and resets shuffle of selected pattern.
 - Added - Save as .caustic tied to config property, "saveAsCaustic":true
 - Added - Global action screen (moved scale, scale key and time signature to this screen).
