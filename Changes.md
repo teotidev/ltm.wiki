@@ -1,3 +1,8 @@
+# 0.9.4 []
+
+- Added - Song trash icon for section item removal.
+- Fixed - Setting color keyboard change is not refreshing UI.
+
 # 0.9.3 [10-26-2017]
 
 - Added - Show indication of has notes for whole global pattern.
