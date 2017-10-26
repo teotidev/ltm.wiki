@@ -1,5 +1,8 @@
 # 0.9.4 []
 
+# 0.9.4 [10-26-2017]
+
+- Fixed - Crash loading custom Templates.
 - Fixed - Song - DND needs to show blue drag indicator trail.
 - Added - Song trash icon for section item removal.
 - Fixed - Setting color keyboard change is not refreshing UI.
