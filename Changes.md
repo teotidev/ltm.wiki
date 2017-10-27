@@ -1,4 +1,7 @@
-# 0.9.4 []
+# 0.9.5 []
+
+- Added - Setting - General > UI > Status Display duration.
+- Added - Show status when adding note, adjusting velocity.
 
 # 0.9.4 [10-26-2017]
 
