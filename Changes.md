@@ -1,5 +1,6 @@
 # 0.9.5 []
 
+- Fixed - Changing machines would cause a null pointer relating to Mixer.
 - Added - Setting - General > UI > Status Display duration.
 - Added - Show status when adding note, adjusting velocity.
 
