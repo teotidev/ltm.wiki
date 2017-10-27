@@ -1,4 +1,4 @@
-# 0.9.5 []
+# 0.9.5 [10-27-2017]
 
 - Fixed - Changing machines would cause a null pointer relating to Mixer.
 - Added - Setting - General > UI > Status Display duration.
