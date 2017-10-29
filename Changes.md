@@ -1,5 +1,6 @@
-# 0.9.6 []
+# 0.9.7 []
 
+- Added - Pattern position drag and drop, Move, Paste, Clear and Paste, Clear (drop on X).
 - Fixed - Mixer high, mid, low knob order.
 - Fixed - SVFilter bug, removed cut_mod since it doesn't exist.
 - Fixed - Modular DADSR order.
