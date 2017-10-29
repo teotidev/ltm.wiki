@@ -1,3 +1,9 @@
+# 0.9.6 []
+
+- Fixed - Mixer high, mid, low knob order.
+- Fixed - SVFilter bug, removed cut_mod since it doesn't exist.
+- Fixed - Modular DADSR order.
+
 # 0.9.5 [10-27-2017]
 
 - Fixed - Changing machines would cause a null pointer relating to Mixer.
