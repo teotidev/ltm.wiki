@@ -1,5 +1,10 @@
 # 0.9.7 []
 
+- Added - When dnd position control, switch to pattern actions.
+- Fixed - Load beatbox samples, control name not updated.
+- Fixed - Favorites don't work in Beatbox multi sample load.
+- Fixed - Copy not enabled if a non selected machine has pattern data.
+- Added - Double pattern dialog.
 - Fixed - Bug - project load crash.
 - Fixed - Bug - ReferenceError 1069 - lfo's in a padsynth.
 - Added - Pattern position drag and drop, Move, Paste, Clear and Paste, Clear (drop on X).
