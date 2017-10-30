@@ -1,7 +1,12 @@
-# 0.9.7 []
+# 0.9.8 []
 
+- Added - Automation now paste/replace/clear with position dnd operation.
+- Fixed - Bug - dragging an empty measure over one that had notes in it.
+- Fixed - Section resize, item looses color.
+- Fixed - SongMode - if playing when saved, song mode still enabled when project loaded.
+- Fixed - Section - rewind needs to restart at section start.
 - Added - When dnd position control, switch to pattern actions.
-- Fixed - Load beatbox samples, control name not updated.
+- Fixed - Mixer - update remote controls when samples are loaded.
 - Fixed - Favorites don't work in Beatbox multi sample load.
 - Fixed - Copy not enabled if a non selected machine has pattern data.
 - Added - Double pattern dialog.
