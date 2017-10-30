@@ -1,5 +1,7 @@
 # 0.9.8 []
 
+- Fixed - Bug - one measure does not allow dnd from position control.
+- Added - Pattern is follow for each pattern.
 - Added - Automation now paste/replace/clear with position dnd operation.
 - Fixed - Bug - dragging an empty measure over one that had notes in it.
 - Fixed - Section resize, item looses color.
