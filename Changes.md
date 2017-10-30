@@ -1,5 +1,7 @@
 # 0.9.7 []
 
+- Fixed - Bug - project load crash.
+- Fixed - Bug - ReferenceError 1069 - lfo's in a padsynth.
 - Added - Pattern position drag and drop, Move, Paste, Clear and Paste, Clear (drop on X).
 - Fixed - Mixer high, mid, low knob order.
 - Fixed - SVFilter bug, removed cut_mod since it doesn't exist.
