@@ -1,4 +1,6 @@
-# 0.9.8 []
+# 0.9.9 []
+
+# 0.9.8 [10-30-2017]
 
 - Fixed - Bug - one measure does not allow dnd from position control.
 - Added - Pattern is follow for each pattern.
