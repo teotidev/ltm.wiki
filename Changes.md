@@ -1,5 +1,7 @@
 # 0.9.9 []
 
+- Fixed - Regression Beatbox sample load NPE.
+
 # 0.9.8 [10-30-2017]
 
 - Fixed - Bug - one measure does not allow dnd from position control.
