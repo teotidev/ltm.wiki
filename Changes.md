@@ -1,5 +1,7 @@
 # 0.9.9 []
 
+- Added - Piano Roll - Quantize toggle and impl.
+- Added - Piano Roll move, set start, end note.
 - Fixed - Regression Beatbox sample load NPE.
 
 # 0.9.8 [10-30-2017]
