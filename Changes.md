@@ -1,6 +1,10 @@
-# 0.9.9 []
+# 0.9.x []
 
+- Added - Piano Roll note length memory.
+- Added - Piano Roll Selection (lasso, time, multi.
+- Added - Piano Roll - snap toggle button and impl.
 - Added - Piano Roll - Quantize toggle and impl.
+- Added - Piano Roll - v/h scroll memory per pattern.
 - Added - Piano Roll move, set start, end note.
 - Fixed - Regression Beatbox sample load NPE.
 
