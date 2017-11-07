@@ -1,5 +1,7 @@
 # 0.9.x []
 
+- Added - Piano Roll - select pitch range.
+- Changed - Piano Roll - select none/all same button.
 - Added - Piano Roll note length memory.
 - Added - Piano Roll Selection (lasso, time, multi.
 - Added - Piano Roll - snap toggle button and impl.
