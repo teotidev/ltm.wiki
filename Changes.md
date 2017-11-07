@@ -1,5 +1,6 @@
 # 0.9.x []
 
+- Added - Piano Roll - Note mute.
 - Added - Piano Roll - select pitch range.
 - Changed - Piano Roll - select none/all same button.
 - Added - Piano Roll note length memory.
