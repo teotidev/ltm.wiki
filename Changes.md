@@ -1,5 +1,7 @@
 # 0.9.x []
 
+- Added - Setting Mixer > UI > Focus soloed machine.
+
 # 0.9.18 [10-09-207]
 
 - Fixed - Removed swipe gestures from drawers.
