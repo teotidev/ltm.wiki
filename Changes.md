@@ -7,6 +7,8 @@
 - Added - Selection Modes Invert, Randomize Selection, Random Select
 - Added - Global Velocity in App Tools top drawer
 - Added - Whole, Half notes to resolution popup, graphics still messed but grid works.
+- Added - Piano Roll - Undo.
+- Added - Piano Roll - multi note lengthen.
 - Added - Piano Roll - Note mute.
 - Added - Piano Roll - select pitch range.
 - Changed - Piano Roll - select none/all same button.
