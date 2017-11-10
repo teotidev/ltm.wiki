@@ -1,5 +1,12 @@
 # 0.9.x []
 
+# 0.9.18 [10-09-207]
+
+- Fixed - Removed swipe gestures from drawers.
+- Added - Experimental 128th resolution.
+- Added - Selection Modes Invert, Randomize Selection, Random Select
+- Added - Global Velocity in App Tools top drawer
+- Added - Whole, Half notes to resolution popup, graphics still messed but grid works.
 - Added - Piano Roll - Note mute.
 - Added - Piano Roll - select pitch range.
 - Changed - Piano Roll - select none/all same button.
