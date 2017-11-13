@@ -1,8 +1,10 @@
 # 0.9.x []
 
+- Added - Project - Save As menu item.
+- Added - Main Menu - Export sub menu.
 - Added - Setting Mixer > UI > Focus soloed machine.
 
-# 0.9.18 [10-09-207]
+# 0.9.18 [11-09-207]
 
 - Fixed - Removed swipe gestures from drawers.
 - Added - Experimental 128th resolution.
