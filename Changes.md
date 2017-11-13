@@ -1,5 +1,6 @@
 # 0.9.x []
 
+- Fixed - Bassline OSC - add index 2 for custom waveform.
 - Added - Mixer pan control under volume slider.
 - Added - Main Menu - Help
 - Added - Project - Save As menu item.
