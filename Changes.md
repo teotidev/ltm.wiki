@@ -1,5 +1,6 @@
 # 0.9.x []
 
+- Added - Main Menu - Help
 - Added - Project - Save As menu item.
 - Added - Main Menu - Export sub menu.
 - Added - Setting Mixer > UI > Focus soloed machine.
