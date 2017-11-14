@@ -1,5 +1,6 @@
 # 0.9.x []
 
+# 0.9.19 [11-14-2017]
 - Added - Setting - Piano Roll > UI > Auto scroll speed.
 - Fixed - Piano Roll selection/move/drag, Major performance increase.
 - Fixed - Bassline OSC - add index 2 for custom waveform.
