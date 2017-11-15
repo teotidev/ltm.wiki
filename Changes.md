@@ -1,5 +1,7 @@
 # 0.9.x []
 
+- Added - Piano Roll Move/Velocity enable for create, edit note mode.
+
 # 0.9.19 [11-14-2017]
 - Added - Setting - Piano Roll > UI > Auto scroll speed.
 - Fixed - Piano Roll selection/move/drag, Major performance increase.
