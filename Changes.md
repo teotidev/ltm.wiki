@@ -1,3 +1,8 @@
+# 0.9.x []
+
+- Fixed - Load Project bug that would leave piano roll empty and cause crash on touch.
+- Fixed - Copy/Cut/Paste bug that leaves options inaccessible.
+
 # 0.9.20 [11-15-2017]
 
 - Changed - UI stuff, button placements, pretty concrete now.
