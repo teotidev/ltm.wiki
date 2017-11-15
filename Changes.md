@@ -1,5 +1,6 @@
 # 0.9.x []
 
+- Fixed - Piano Roll touch bug, invalid notes were in selection and copied, then move/velocity operations would crash.
 - Fixed - Load Project bug that would leave piano roll empty and cause crash on touch.
 - Fixed - Copy/Cut/Paste bug that leaves options inaccessible.
 
