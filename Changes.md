@@ -1,5 +1,8 @@
 # 0.9.x []
 
+- Changed - UI stuff, button placements, pretty concrete now.
+- Added - Piano Roll note mute.
+- Fixed - Piano Roll bugs, other things.
 - Added - Piano Roll Move/Velocity enable for create, edit note mode.
 
 # 0.9.19 [11-14-2017]
