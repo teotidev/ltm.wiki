@@ -1,5 +1,6 @@
 # 0.9.x []
 
+- Fixed - Piano Roll - setting velocity of mutes notes would un mute and leave note's audio in broken on state.
 - Added - Piano Roll Move mode, Move moves selection, Duplicate, duplicates selection instead of moving.
 - Added - Piano Roll pan setting per pattern.
 - Added - Note Mute dialog, apply mute operation to selected or all notes.
