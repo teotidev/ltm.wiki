@@ -1,5 +1,7 @@
 # 0.9.x []
 
+- Added - Piano Roll Move mode, Move moves selection, Duplicate, duplicates selection instead of moving.
+- Added - Piano Roll pan setting per pattern.
 - Added - Note Mute dialog, apply mute operation to selected or all notes.
 - Fixed - Piano Roll Pan - panning in the piano roll, keyboard follows and scroll positions saved.
 - Fixed - Piano Roll touch bug, invalid notes were in selection and copied, then move/velocity operations would crash.
