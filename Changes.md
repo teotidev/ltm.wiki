@@ -1,5 +1,7 @@
 # 0.9.x []
 
+# 0.9.21 [11-16-2017]
+
 - Fixed - Piano Roll - setting velocity of mutes notes would un mute and leave note's audio in broken on state.
 - Added - Piano Roll Move mode, Move moves selection, Duplicate, duplicates selection instead of moving.
 - Added - Piano Roll pan setting per pattern.
