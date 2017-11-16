@@ -1,5 +1,6 @@
 # 0.9.x []
 
+- Added - Note Mute dialog, apply mute operation to selected or all notes.
 - Fixed - Piano Roll Pan - panning in the piano roll, keyboard follows and scroll positions saved.
 - Fixed - Piano Roll touch bug, invalid notes were in selection and copied, then move/velocity operations would crash.
 - Fixed - Load Project bug that would leave piano roll empty and cause crash on touch.
