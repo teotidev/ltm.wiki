@@ -1,8 +1,11 @@
 # 0.9.x []
 
+# 0.9.23 [11-17-2017]
+
 - Added - Application Full screen toggle mode in right drawer.
 - Fixed - Crash when settings were adjusted and tapping on piano roll after applying settings.
 - Added - Piano Roll - Note audition mode.
+- Fixed - Various bugs.
 
 # 0.9.21 [11-16-2017]
 
