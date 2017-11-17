@@ -1,5 +1,8 @@
 # 0.9.x []
 
+- Fixed - Crash when settings we adjusted and tapping on piano roll after applying settings.
+- Added - Piano Roll - Note audition mode.
+
 # 0.9.21 [11-16-2017]
 
 - Fixed - Piano Roll - setting velocity of mutes notes would un mute and leave note's audio in broken on state.
