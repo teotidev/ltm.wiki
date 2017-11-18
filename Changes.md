@@ -1,5 +1,6 @@
 # 0.9.x []
 
+- Fixed - Hold down to audition and then sustain a note and let go so its still sustaining.
 - Fixed - Only one note on indication in keyboard.
 - Added - Note Clear selection.
 - Fixed - DND measure undo/redo
