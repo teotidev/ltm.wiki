@@ -1,5 +1,7 @@
 # 0.9.x []
 
+- Fixed - Pattern select control, long press duration to 1.5 seconds, 0.5 would cause dialog to show to easily.
+- Fixed - Initial section play, loop points are not set.
 - Fixed - Hold down to audition and then sustain a note and let go so its still sustaining.
 - Fixed - Only one note on indication in keyboard.
 - Added - Note Clear selection.
