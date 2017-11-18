@@ -1,5 +1,9 @@
 # 0.9.x []
 
+- Added - Note Clear selection.
+- Fixed - DND measure undo/redo
+- Fixed - Polyphony in Volume control page.
+
 # 0.9.23 [11-17-2017]
 
 - Added - Application Full screen toggle mode in right drawer.
