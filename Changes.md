@@ -1,5 +1,6 @@
 # 0.9.x []
 
+- Fixed - Only one note on indication in keyboard.
 - Added - Note Clear selection.
 - Fixed - DND measure undo/redo
 - Fixed - Polyphony in Volume control page.
