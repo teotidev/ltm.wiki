@@ -1,5 +1,6 @@
 # 0.9.x []
 
+- Changed - Machine, Pattern, Song Section edit(long press) to popup actions lists.
 - Fixed - Piano Roll scrolling logic, should be more stable with undo/redo positioning.
 - Fixed - Scroll bar not following in audition, selection mode.
 - Fixed - Pattern select control, long press duration to 1.5 seconds, 0.5 would cause dialog to show to easily.
