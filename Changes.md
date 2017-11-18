@@ -1,5 +1,6 @@
 # 0.9.x []
 
+- Fixed - Measure DND copies and pastes keys but is not inserted into the undo stack.
 - Added - Undo/Redo progress bars to show how many items are in each buffer.
 - Added - Right Drawer, Pattern view - number of selected notes status text.
 - Changed - Machine, Pattern, Song Section edit(long press) to popup actions lists.
