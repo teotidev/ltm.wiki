@@ -1,5 +1,7 @@
 # 0.9.x []
 
+# 0.9.24 [11-18-2017]
+
 - Fixed - Measure DND copies and pastes keys but is not inserted into the undo stack.
 - Added - Undo/Redo progress bars to show how many items are in each buffer.
 - Added - Right Drawer, Pattern view - number of selected notes status text.
