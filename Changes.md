@@ -1,5 +1,8 @@
 # 0.9.x []
 
+- Fixed - PianoRoll - Initial scroll positions.
+- Added - LoadPreset action in machine control popup. (Modular is not supported at this time)
+
 # 0.9.24 [11-18-2017]
 
 - Fixed - Measure DND copies and pastes keys but is not inserted into the undo stack.
