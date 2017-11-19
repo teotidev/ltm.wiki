@@ -1,5 +1,7 @@
 # 0.9.x []
 
+- Fixed - Pan - isFollow sync bug. If pan is enabled when is follow is set, it will still be enabled when is follow is unset.
+- Added - Added back 32/64 note resolution.
 - Fixed - PianoRoll - Initial scroll positions.
 - Added - LoadPreset action in machine control popup. (Modular is not supported at this time)
 
