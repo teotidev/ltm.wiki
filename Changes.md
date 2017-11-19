@@ -1,5 +1,7 @@
 # 0.9.x []
 
+# 0.9.25 [11-19-2017]
+
 - Fixed - Various bugs, to little to mention.
 - Added - 1x, 2x, 4x and 8x Zoom factors.
 - Fixed - Pan - isFollow sync bug. If pan is enabled when is follow is set, it will still be enabled when is follow is unset.
