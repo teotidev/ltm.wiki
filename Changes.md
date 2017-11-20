@@ -1,5 +1,7 @@
 # 0.9.x []
 
+- Fixed - 32/64 resolution, measure bar renders based on actual number of measures.
+
 # 0.9.25 [11-19-2017]
 
 - Fixed - Various bugs, to little to mention.
