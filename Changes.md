@@ -1,5 +1,7 @@
 # 0.9.x []
 
+- Fixed - Scroll bar shows in zooms that don't scroll.
+- Fixed - isFollow beat calc incorrect for zoom levels.
 - Added - Hookup command labels to status when undo/redo is executed.
 - Fixed - Audition needs smaller drag buffer.
 - Fixed - Control touch down shows status value and path.
