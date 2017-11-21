@@ -1,5 +1,8 @@
 # 0.9.x []
 
+# 0.9.26 [11-21-2017]
+
+- Added - Beat markers in Piano Roll.
 - Fixed - Scroll bar shows in zooms that don't scroll.
 - Fixed - isFollow beat calc incorrect for zoom levels.
 - Added - Hookup command labels to status when undo/redo is executed.
