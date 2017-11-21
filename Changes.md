@@ -1,5 +1,8 @@
 # 0.9.x []
 
+- Fixed - Audition needs smaller drag buffer.
+- Fixed - Control touch down shows status value and path.
+- Fixed - Effect add/remove control needs X or some indication it removes.
 - Fixed - 32/64 resolution, measure bar renders based on actual number of measures.
 
 # 0.9.25 [11-19-2017]
