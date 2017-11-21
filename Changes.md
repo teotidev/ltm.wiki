@@ -1,5 +1,6 @@
 # 0.9.x []
 
+- Added - Hookup command labels to status when undo/redo is executed.
 - Fixed - Audition needs smaller drag buffer.
 - Fixed - Control touch down shows status value and path.
 - Fixed - Effect add/remove control needs X or some indication it removes.
