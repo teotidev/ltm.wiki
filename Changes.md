@@ -1,5 +1,8 @@
 # 0.9.x []
 
+- Added - Tempo label in front of pattern name in display.
+- Fixed - Crash bug setting zoom which would crash setting resolution.
+
 # 0.9.26 [11-21-2017]
 
 - Added - Beat markers in Piano Roll.
