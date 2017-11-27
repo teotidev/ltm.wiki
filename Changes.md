@@ -1,5 +1,11 @@
 # 0.9.x []
 
+# 0.9.27 [11-27-2017]
+
+- Added - More bugs, not really a stable release for scroll and other things.
+- Changed - Major UI work, pretty much it for the design now.
+- Added - Multi - not audition on piano roll move.
+- Fixed - Refactored Piano Roll rendering, 5X speed increase.
 - Added - Tempo label in front of pattern name in display.
 - Fixed - Crash bug setting zoom which would crash setting resolution.
 
