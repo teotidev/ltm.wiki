@@ -1,5 +1,23 @@
 # 0.9.x []
 
+# 0.9.28 [11-29-2017]
+
+- Fixed - Is follow not available for 32/64 in 1 measure 1X.
+- Added - MachineSelect, MuteSolo bars to song matrix screen.
+- Added - VU now monitors signal when sequencer is not playing.
+- Fixed - Note move-create would allow longpress if not moved.
+- Fixed - Note move/create would not remove the initial note down, so undo only removed the moved position.
+- Added - Double tap on machinebutton to switch from Mixer to Pattern and Pattern to Mixer (focuses the Param page).
+- Added - Ability to record notes with the audition keyboard when record is activated.
+- Added - Audition keyboard for mixer and pattern view.
+- Fixed - Piano Roll - Zoom sometimes would not show scrollbars.
+- Added - Color option for Macro Page in page edit popup.
+- Fixed - Crash when on a macro page and selecting a pattern or machine.
+- Fixed - Piano Roll - keyboard note active stuck.
+- Fixed - Piano Roll - Audition would play mute notes.
+- Fixed - Remove length limit on beatbox notes.
+- Fixed - Changing Key/Scale does not honor note mute (re adds the note).
+
 # 0.9.27 [11-27-2017]
 
 - Added - More bugs, not really a stable release for scroll and other things.
