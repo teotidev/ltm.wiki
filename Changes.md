@@ -1,5 +1,19 @@
 # 0.9.x []
 
+# 0.9.30 [12-01-2017]
+
+- Fixed - New Project bug
+- Added - Organ, 8Bit controls
+- Added - New UI could be buggy as hell
+
+# 0.9.29 [11-30-2017]
+ 
+- Added - New Project (blank)
+- Added - Import/Export Sound
+- Added - Create empty machine
+- Added - Create machine from preset
+- Note - This build is highly experimental, stable one will be around on Monday or so.
+
 # 0.9.28 [11-29-2017]
 
 - Fixed - Is follow not available for 32/64 in 1 measure 1X.
