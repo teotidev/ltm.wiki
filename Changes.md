@@ -1,5 +1,10 @@
 # 0.9.x []
 
+# 0.9.41 [12-17-2017]
+
+- Fixed - (Regression) Position selector.
+- Fixed - (Regression) Template load crash.
+
 # 0.9.40 [12-17-2017]
 
 - Refactored - Large part of clip/pattern framwork.
