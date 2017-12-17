@@ -1,5 +1,14 @@
 # 0.9.x []
 
+# 0.9.40 [12-17-2017]
+
+- Refactored - Large part of clip/pattern framwork.
+- Added - Accent/Slide to note edits.
+- Added - Arranger UI to replace song matrix grid.
+- Fixed - PatternPropertiesDialog crash.
+- Added - Blue indicator on pattern button to show the pattern exists in a song arranger.
+- Added - Help UI for application controls in the main menu.
+
 # 0.9.30 [12-01-2017]
 
 - Fixed - New Project bug
