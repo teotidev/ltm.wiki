@@ -2,6 +2,7 @@
 
 # 0.9.41 [12-17-2017]
 
+- Fixed - (Regression) Scale & Key Change.
 - Fixed - (Regression) Position selector.
 - Fixed - (Regression) Template load crash.
 
