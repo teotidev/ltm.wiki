@@ -1,5 +1,25 @@
 # 0.9.x []
 
+# 0.9.42 [12-27-2017]
+
+- Note - Expect anything in these couple next releases, lots changed.
+- Added - Arranger clip Copy, Paste, Cut and Clear operations.
+- Added - Arranger Move/Duplicate clip mode.
+- Fixed - Pattern selection enable for controls, lasso selection.
+- Added - Arranger is follow toggle button.
+- Fixed - Load Template, scale set to Chromatic, key C.
+- Fixed - Arranger - Track scale is based on tracks in view.
+- Fixed - Create machine from Preset audition.
+- Fixed - Measure DND bug, last note not copied or duplicated.
+- Fixed - Scroll memory in patterns.
+- Fixed - DND y offset no lined up when scrolling to drop.
+- Fixed - Note/Clips now size only within 30 pixels of start or end, the rest of the clip moves.
+- Fixed - Arranger needs to honor snap down to a beat.
+- Added - Clear undo buffer, remove Selected clips are in clip operations popup.
+- Fixed - Closing right drawer does not close keyboard.
+- Fixed - Import Sound does not honor note mutes.
+- Fixed - Arranger - Multi Select non functional.
+
 # 0.9.41 [12-17-2017]
 
 - Fixed - (Regression) Scale & Key Change.
