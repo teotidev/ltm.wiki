@@ -3,6 +3,10 @@
 # 0.9.42 [12-27-2017]
 
 - Note - Expect anything in these couple next releases, lots changed.
+- Fixed - SubSynth automate LFO2 Rate.
+- Fixed - Bassline automate pulse width.
+- Fixed - 8BitSynth automate controls.
+- Fixed - Organ automate controls (drawbars still need automation).
 - Added - Arranger clip Copy, Paste, Cut and Clear operations.
 - Added - Arranger Move/Duplicate clip mode.
 - Fixed - Pattern selection enable for controls, lasso selection.
