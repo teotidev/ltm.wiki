@@ -1,5 +1,20 @@
 # 0.9.x []
 
+0.9.43 [12-28-2017]
+
+- Fixed - AuditionModel for preview/load of multiple beatbox samples.
+- Fixed - MachineMixer - controls need to be updated for volume and pan changes.
+- Fixed - RemoteControl - controls need to be updated for volume and pan changes.
+- Added - Arranger - Clear all section markers action.
+- Added - Machine - Setting General > UI > Visible Machines for visible number of machines
+- Fixed - Machine - Mute/Solo info is not connected to mixer .
+- Fixed - Machine - Allow mute/solo bar to scroll machines.
+- Fixed - Machine mute/solo - buttons/background should be disabled when a machine is not active.
+- Fixed - RewindControl visible on song mode only.
+- Fixed - New Project - press play crash.
+- Added - New Project From Template allows inclusion/exclusion of pattern and track data as checkboxes in dialog.
+
+
 # 0.9.42 [12-27-2017]
 
 - Note - Expect anything in these couple next releases, lots changed.
