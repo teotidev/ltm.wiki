@@ -1,6 +1,13 @@
 # 0.9.x []
 
-0.9.43 [12-28-2017]
+# 0.9.44 [12-29-2017]
+
+- Fixed - Various other little bugs.
+- Fixed - Load machine from Preset was broken with Modular and did not create sub components.
+- Removed - "Load Sound" as settings are not available for straight off export to a Sound folder like Guide does.
+- Fixed - Crash on Play sample in multi sample Beatbox load.
+
+# 0.9.43 [12-28-2017]
 
 - Fixed - AuditionModel for preview/load of multiple beatbox samples.
 - Fixed - MachineMixer - controls need to be updated for volume and pan changes.
