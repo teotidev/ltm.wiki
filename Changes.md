@@ -1,5 +1,18 @@
 # 0.9.x []
 
+# 0.9.45 [01-02-2018]
+
+- Fixed - Copy/Paste and Undo/Redo of notes that contain accent and slide flags.
+- Fixed - VU not enabled in Arranger and some other situations.
+- Added - Pattern - Link toggle to play patterns linked with pattern change.
+- Fixed - Arranger - Clip loop lines.
+- Fixed - Arranger - pattern mode, do not show playhead.
+- Fixed - Load/New/Create actions stop sequencer.
+- Fixed - Crash when removing a BeatBox machine.
+- Fixed - Crash resorting PianoRoll children.
+- Fixed - MachineMixerInfos validate UI when machine is removed and all machines removed.
+- Fixed - MachineMixerInfo - sync ui sliders.
+
 # 0.9.44 [12-29-2017]
 
 - Fixed - Various other little bugs.
